@@ -27,16 +27,17 @@ def test_parse_sysmon_xml_supported_events_and_raw_preserved() -> None:
     assert parsed[0].record_id == 101
     assert parsed[0].host == "LAB-WIN11-01"
     assert parsed[0].parsed_data["Image"].endswith("notepad.exe")
-    assert "<EventID>1</EventID>" in parsed[0].raw_event
+    assert parsed[0].raw_event == xml_events[0]
 
     assert parsed[1] is not None
     assert parsed[1].sysmon_event_id == 3
     assert parsed[1].parsed_data["DestinationPort"] == "18888"
-    assert "<EventID>3</EventID>" in parsed[1].raw_event
+    assert parsed[1].raw_event == xml_events[1]
 
     assert parsed[2] is not None
     assert parsed[2].sysmon_event_id == 11
     assert parsed[2].parsed_data["TargetFilename"].endswith("sample_benign_1.txt")
+    assert parsed[2].raw_event == xml_events[2]
 
     assert parsed[3] is None
     assert parse_sysmon_xml("") is None

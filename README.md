@@ -57,5 +57,6 @@ For Sysmon setup, sample event generation, and snapshot guidelines, see [lab/REA
 ## Team Workflow Rules
 
 1. Direct pushes to `main` are blocked; all changes land via Pull Request.
-2. Every phase requires Owner implementation, Reviewer verification, a merged PR, a Git tag, and a `docs/handoff/phase-XX.md` report.
-3. All attack simulations and response executions are strictly confined to an isolated Lab VM with a clean Snapshot.
+2. Pull requests and pushes to `main` run the Windows pytest workflow on Python 3.11 and 3.12.
+3. Every phase requires Owner implementation, Reviewer verification, a merged PR, a Git tag, and a `docs/handoff/phase-XX.md` report.
+4. All attack simulations and response executions are strictly confined to an isolated Lab VM with a clean Snapshot.
