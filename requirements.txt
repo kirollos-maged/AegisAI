@@ -1,0 +1,3 @@
+# Phase 1 dependencies (Windows Sysmon Collector + Testing)
+pywin32>=306; sys_platform == "win32"
+pytest>=8.0.0

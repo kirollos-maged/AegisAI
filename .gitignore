@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Databases & Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Data artifacts (keep sample baseline & folder markers tracked)
+data/raw/*.jsonl
+data/raw/.collector_state.json
+data/raw/*.tmp
+!data/raw/.gitkeep
+!data/raw/sample_events.jsonl
+data/processed/*
+!data/processed/.gitkeep
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
