@@ -1,0 +1,23 @@
+<Sysmon schemaversion="4.90">
+  <HashAlgorithms>sha256</HashAlgorithms>
+  <EventFiltering>
+    <!-- Event ID 1: Process Creation -->
+    <!-- Minimal exclusions so benign apps (notepad.exe) and test scenarios are fully captured -->
+    <ProcessCreate onmatch="exclude">
+    </ProcessCreate>
+
+    <!-- Event ID 3: Network Connection -->
+    <!-- Captures TCP/UDP connections including loopback Lab tests -->
+    <NetworkConnect onmatch="exclude">
+      <Image condition="is">C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe</Image>
+    </NetworkConnect>
+
+    <!-- Event ID 11: File Create -->
+    <!-- Exclude the collector's own output directory to avoid self-logging loops -->
+    <FileCreate onmatch="exclude">
+      <TargetFilename condition="contains">\AegisAI\data\raw\</TargetFilename>
+      <TargetFilename condition="contains">\SOC\data\raw\</TargetFilename>
+      <Image condition="is">C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe</Image>
+    </FileCreate>
+  </EventFiltering>
+</Sysmon>

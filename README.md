@@ -7,7 +7,7 @@ Lab-validated SOC pipeline for Windows Sysmon telemetry collection, event normal
 ```text
 AegisAI/
 ├── backend/app/
-│   ├── collectors/      # Windows Sysmon event collector
+│   ├── collectors/      # Windows Sysmon event collector (Event IDs 1, 3, 11)
 │   ├── normalization/   # Unified event schema normalization
 │   ├── detection/       # Rule evaluation engine & detection rules
 │   ├── correlation/     # Alert grouping & incident scoring
@@ -29,17 +29,33 @@ AegisAI/
 - **Python:** 3.11+
 - **Version Control:** Git (PR-only merges into `main`)
 
-## Quick Start (Development Environment)
+## Quick Start (Development & Testing)
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-pytest
+pytest -v
 ```
+
+## Running the Sysmon Collector (One Command)
+
+Run inside an elevated PowerShell / terminal on the Windows Lab VM:
+
+```powershell
+python -m backend.app.collectors.sysmon_collector --output data/raw/events.jsonl
+```
+
+To continuously watch for new Sysmon events:
+
+```powershell
+python -m backend.app.collectors.sysmon_collector --output data/raw/events.jsonl --watch --interval 2
+```
+
+For Sysmon setup, sample event generation, and snapshot guidelines, see [lab/README.md](lab/README.md).
 
 ## Team Workflow Rules
 
-1. Direct pushes to `main` are disabled after initial setup; all changes land via Pull Request.
+1. Direct pushes to `main` are blocked; all changes land via Pull Request.
 2. Every phase requires Owner implementation, Reviewer verification, a merged PR, a Git tag, and a `docs/handoff/phase-XX.md` report.
 3. All attack simulations and response executions are strictly confined to an isolated Lab VM with a clean Snapshot.
