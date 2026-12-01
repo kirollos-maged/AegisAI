@@ -1,0 +1,115 @@
+<Events>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385F-C22A-43E0-BF4C-06F5698FFBD9}"/>
+      <EventID>1</EventID>
+      <Version>5</Version>
+      <Level>4</Level>
+      <Task>1</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-12-01T11:20:05.1234567Z"/>
+      <EventRecordID>101</EventRecordID>
+      <Correlation/>
+      <Execution ProcessID="2440" ThreadID="3120"/>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>LAB-WIN11-01</Computer>
+      <Security UserID="S-1-5-18"/>
+    </System>
+    <EventData>
+      <Data Name="RuleName">-</Data>
+      <Data Name="UtcTime">2026-12-01 11:20:05.123</Data>
+      <Data Name="ProcessGuid">{AAAAAAAA-1111-2222-3333-000000000101}</Data>
+      <Data Name="ProcessId">4820</Data>
+      <Data Name="Image">C:\Windows\System32\notepad.exe</Data>
+      <Data Name="CommandLine">"C:\Windows\System32\notepad.exe"</Data>
+      <Data Name="CurrentDirectory">C:\Users\lab_user\</Data>
+      <Data Name="User">LAB-WIN11-01\lab_user</Data>
+      <Data Name="Hashes">SHA256=ABCDEF1234567890</Data>
+      <Data Name="ParentProcessId">3312</Data>
+      <Data Name="ParentImage">C:\Windows\explorer.exe</Data>
+      <Data Name="ParentCommandLine">C:\Windows\Explorer.EXE</Data>
+    </EventData>
+  </Event>
+
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385F-C22A-43E0-BF4C-06F5698FFBD9}"/>
+      <EventID>3</EventID>
+      <Version>5</Version>
+      <Level>4</Level>
+      <Task>3</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-12-01T11:20:09.4567890Z"/>
+      <EventRecordID>102</EventRecordID>
+      <Correlation/>
+      <Execution ProcessID="2440" ThreadID="3120"/>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>LAB-WIN11-01</Computer>
+      <Security UserID="S-1-5-18"/>
+    </System>
+    <EventData>
+      <Data Name="RuleName">-</Data>
+      <Data Name="UtcTime">2026-12-01 11:20:09.456</Data>
+      <Data Name="ProcessGuid">{AAAAAAAA-1111-2222-3333-000000000102}</Data>
+      <Data Name="ProcessId">5100</Data>
+      <Data Name="Image">C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Data>
+      <Data Name="User">LAB-WIN11-01\lab_user</Data>
+      <Data Name="Protocol">tcp</Data>
+      <Data Name="Initiated">true</Data>
+      <Data Name="SourceIp">127.0.0.1</Data>
+      <Data Name="SourcePort">51422</Data>
+      <Data Name="DestinationIp">127.0.0.1</Data>
+      <Data Name="DestinationPort">18888</Data>
+    </EventData>
+  </Event>
+
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385F-C22A-43E0-BF4C-06F5698FFBD9}"/>
+      <EventID>11</EventID>
+      <Version>2</Version>
+      <Level>4</Level>
+      <Task>11</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-12-01T11:20:12.7890123Z"/>
+      <EventRecordID>103</EventRecordID>
+      <Correlation/>
+      <Execution ProcessID="2440" ThreadID="3120"/>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>LAB-WIN11-01</Computer>
+      <Security UserID="S-1-5-18"/>
+    </System>
+    <EventData>
+      <Data Name="RuleName">-</Data>
+      <Data Name="UtcTime">2026-12-01 11:20:12.789</Data>
+      <Data Name="ProcessGuid">{AAAAAAAA-1111-2222-3333-000000000102}</Data>
+      <Data Name="ProcessId">5100</Data>
+      <Data Name="Image">C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Data>
+      <Data Name="TargetFilename">C:\Temp\aegis_sample_lab\sample_benign_1.txt</Data>
+      <Data Name="CreationUtcTime">2026-12-01 11:20:12.789</Data>
+      <Data Name="User">LAB-WIN11-01\lab_user</Data>
+    </EventData>
+  </Event>
+
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385F-C22A-43E0-BF4C-06F5698FFBD9}"/>
+      <EventID>7</EventID>
+      <Version>3</Version>
+      <Level>4</Level>
+      <Task>7</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-12-01T11:20:15.0000000Z"/>
+      <EventRecordID>104</EventRecordID>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>LAB-WIN11-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="ImageLoaded">C:\Windows\System32\ntdll.dll</Data>
+    </EventData>
+  </Event>
+</Events>
